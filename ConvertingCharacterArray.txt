@@ -1,0 +1,51 @@
+Task 1: Decode the Reversed Messages
+Here is the JavaScript implementation using .split(''), .reverse(), and .join('') to decode all four secret agency messages:
+
+
+// Function to decode a reversed message
+function decodeMessage(reversedStr) {
+    return reversedStr.split('').reverse().join('');
+}
+
+// 1. Message 1
+const msg1 = " !yako eb ll'uoy dna ,gniog peeK !sgnittes fo yteirav a ni slliks gnidoc esu osla nac uoY !ti teg ll'uoy ,tsisrep uoy fi tub ,tsrif ta drah mees yam gnidoC";
+console.log(decodeMessage(msg1));
+// Output: Coding may seem hard at first, but if you persist, you'll get it! You can also use coding skills in a variety of settings! Keep going, and you'll be okay!
+
+// 2. Message 2
+const msg2 = "!ecitcarp htiw retteb teg ll‘uoy ,emit ekaT .tsrif ta drah leef lliw gnitirw edoc tuB";
+console.log(decodeMessage(msg2));
+// Output: But code writing will feel hard at first. Take time, you’ll get better with practice!
+
+// 3. Message 3
+const msg3 = "!elpoep rehto morf tnereffid on era uoy ,elbuort evah uoy fI .lanoisseforp a ekil leef ot evah t'nod uoY";
+console.log(decodeMessage(msg3));
+// Output: You don't have to feel like a professional. If you have trouble, you are no different from other people!
+
+// 4. Message 4
+const msg4 = ".rettam llits yeht ,smargorp llams etirw ylno nac uoy fI .tnemom tcefrep eht rof tiaw t'noD .yadot trats tsuJ";
+console.log(decodeMessage(msg4));
+// Output: Just start today. Don't wait for the perfect moment. If you can only write small programs, they still matter.
+
+
+Task 2: Write Your Own Reverse Messages
+Here is how you can write your own original messages of inspiration and dynamically reverse them using the exact same array methods:
+
+// Function to encode (reverse) a plain text message
+function encodeMessage(plainStr) {
+    return plainStr.split('').reverse().join('');
+}
+
+// 1. Original messages of inspiration
+const myMessage1 = "Every expert was once a beginner who refused to give up.";
+const myMessage2 = "Small progress each day adds up to big results.";
+
+// 2 & 3. Convert dynamically and log the results
+const encodedMsg1 = encodeMessage(myMessage1);
+const encodedMsg2 = encodeMessage(myMessage2);
+
+console.log(encodedMsg1);
+// Output: .pu evig ot desufer ohw renigeb a ecno saw trepxe yrevE
+
+console.log(encodedMsg2);
+// Output: .stluser gib ot sppa yad hcae ssergorp llamS
